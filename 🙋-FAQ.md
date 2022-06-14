@@ -6,8 +6,6 @@ If you've got any additions or corrections to the FAQ, please [create a issue](h
 
 ***
 
-# FAQ
-
 ## MMD/JTIDS
 
 :question: _In the upper right hand-corner of the MFD, just under the altitude, there are two numbers. What are they?_  
