@@ -1,1 +1,1 @@
-Send us a question: [create a issue](https://github.com/rdeprera/EF2000/issues)
+Submit a question to the [FAQ](https://github.com/rdeprera/EF2000/wiki/%F0%9F%99%8B-FAQ): [create a issue](https://github.com/rdeprera/EF2000/issues)
